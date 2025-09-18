@@ -1,19 +1,24 @@
-html{
-    background-color: rgb(236, 255, 228);
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    /* Add a dark overlay to the background image */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/background.webp');
+    background-blend-mode: darken;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 
-body{
-    font-family:Georgia, 'Times New Roman', Times, serif;
-}
-
-.content{
+.content {
     width: 100%;
     height: 100vh;
     background-size: cover;
     background-position: center;
 }
 
-.navbar{
+.navbar {
     width: 85%;
     margin: auto;
     padding: 35px 0;
@@ -22,20 +27,21 @@ body{
     justify-content: space-between;
 }
 
-.navbar ul li{
+.navbar ul li {
     list-style-type: none;
     display: inline-block;
     margin: 0 20px;
     position: relative;
 }
 
-.navbar ul li a, h1{
+.navbar ul li a,
+h1 {
     text-decoration: none;
-    color: #000000;
+    color: #fdfbfb;
     text-transform: uppercase;
 }
 
-.navbar ul li::after{
+.navbar ul li::after {
     content: '';
     height: 3px;
     width: 0;
@@ -46,16 +52,46 @@ body{
     transition: 0.5s;
 }
 
-.navbar ul li a:active{
+.navbar ul li a:active {
     color: rgb(56, 6, 6);
 }
 
-.navbar ul li:hover:after{
+.navbar ul li:hover:after {
     width: 100%;
 }
 
-.conti{
+.conti {
     display: flex;
     gap: 30rem;
     margin-left: 5rem;
+    margin-right: 5rem;
+    height: 10vh;
+    border-bottom: #000000 solid 2px;
+    box-shadow: 10px 20px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-container {
+    margin: 5rem 10rem;
+    box-shadow: 10px 20px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    height: 10vh;
+    width: 50vh;
+}
+
+/* Make carousel images smaller and scale nicely */
+.carousel-inner img,
+.carousel-item img {
+    max-height: 300px;
+    width: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    display: block;
+}
+
+p {
+    color: white;
+}
+
+h1 {
+    color: #fff !important;
 }
