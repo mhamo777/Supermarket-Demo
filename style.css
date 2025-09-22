@@ -1,14 +1,30 @@
+html {
+    scroll-behavior: smooth;
+}
+/* Fix Bootstrap dropdown menu visibility on dark backgrounds */
+.dropdown-menu {
+    background-color: #222 !important;
+    border: 1px solid #444;
+}
+
+.dropdown-item {
+    color: #fff !important;
+    background-color: transparent !important;
+    transition: background 0.2s, color 0.2s;
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+    background-color: #444 !important;
+    color: #ffd700 !important;
+}
 body {
     font-family: Georgia, 'Times New Roman', Times, serif;
     margin: 0;
     padding: 0;
-    height: 100vh;
-    /* Add a dark overlay to the background image */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/background.webp');
-    background-blend-mode: darken;
-    background-repeat: no-repeat;
+    min-height: 100vh;
+    /* Proper dark overlay for background image */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/background.webp') no-repeat center center fixed;
     background-size: cover;
-    background-position: center;
 }
 
 .content {
@@ -45,7 +61,7 @@ h1 {
     content: '';
     height: 3px;
     width: 0;
-    background: #380303;
+    background: #fbf8f8;
     position: absolute;
     left: 0;
     bottom: -10px;
@@ -53,7 +69,7 @@ h1 {
 }
 
 .navbar ul li a:active {
-    color: rgb(56, 6, 6);
+    color: rgb(249, 249, 249);
 }
 
 .navbar ul li:hover:after {
@@ -65,8 +81,8 @@ h1 {
     gap: 30rem;
     margin-left: 5rem;
     margin-right: 5rem;
-    height: 10vh;
-    border-bottom: #000000 solid 2px;
+    height: 8vh;
+    border-bottom: #000000 solid 3px;
     box-shadow: 10px 20px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -94,4 +110,30 @@ p {
 
 h1 {
     color: #fff !important;
+}
+
+#Products {
+    color: #fff !important;
+    padding: 7rem;
+}
+
+a{
+    color: #fff !important;
+    transition: color 0.3s, font-size 0.3s, transform 0.3s;
+    font-size: large;
+}
+
+a:hover{
+    font-size: larger;
+    color: #558a05 !important;
+    transform: scale(1.5) rotate(-2deg);
+}
+
+#collections {
+    margin-top: 30rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20rem;
+    padding: 3rem;
 }
