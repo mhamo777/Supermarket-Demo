@@ -82,7 +82,7 @@ h1 {
     margin-left: 5rem;
     margin-right: 5rem;
     height: 8vh;
-    border-bottom: #000000 solid 3px;
+    border-bottom: #faf8f8 solid 3px;
     box-shadow: 10px 20px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -117,23 +117,32 @@ h1 {
     padding: 7rem;
 }
 
-a{
+.dropdown-toggle{
     color: #fff !important;
     transition: color 0.3s, font-size 0.3s, transform 0.3s;
-    font-size: large;
+    font-size: 2rem;
 }
 
-a:hover{
-    font-size: larger;
+.dropdown-toggle:hover{
+    font-size: 2.5rem;
     color: #558a05 !important;
     transform: scale(1.5) rotate(-2deg);
 }
 
 #collections {
-    margin-top: 30rem;
+    margin-top: 20rem;
     color: white;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 20rem;
     padding: 3rem;
+}
+
+#bread {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
 }
