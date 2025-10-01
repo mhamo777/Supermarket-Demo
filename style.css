@@ -124,8 +124,8 @@ h1 {
 }
 
 .dropdown-toggle:hover{
-    font-size: 2.5rem;
-    color: #558a05 !important;
+    font-size: 2.2rem;
+    color: #a3a4a2 !important;
     transform: scale(1.5) rotate(-2deg);
 }
 
@@ -145,4 +145,26 @@ h1 {
     align-items: center;
     justify-content: center;
     margin-bottom: 2rem;
+}
+
+#portfolio{
+    margin-top: 8rem;
+    margin-right: 20rem;
+    width: 30rem;
+    height: 25rem;
+
+    border: 1px solid #fbfafa;
+    backdrop-filter: blur(0px);
+    transition: backdrop-filter 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#portfolio:hover {
+    backdrop-filter: blur(10px);
+    transform: scale(1.5) rotate(-2deg);
+}
+
+.flex-box-conti {
+    display: flex;
+    justify-content: space-between;
 }
